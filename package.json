@@ -1,0 +1,33 @@
+{
+  "name": "seedance-3-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for Seedance 3.0 AI video prompt engineering, multi-shot storyboarding, and workflow presets.",
+  "homepage": "https://seedance3ai.video/",
+  "type": "module",
+  "bin": {
+    "seedance-3-mcp": "./src/index.js"
+  },
+  "files": [
+    "src",
+    "README.md"
+  ],
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "seedance-3",
+    "ai-video",
+    "video-generation",
+    "prompt-engineering"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Jennifer249/seedance-3-mcp.git"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  }
+}
